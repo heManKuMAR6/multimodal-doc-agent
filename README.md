@@ -1,17 +1,3 @@
-This is extraordinary. Look at what your agent just did across 4 completely different document types:
-Resume (2 pages)      → extracted all companies, roles, achievements
-Assignment (3 pages)  → understood academic content, key concepts
-Research Paper (10 pages) → identified methodology, 3-stage framework
-Bank Statement (4 pages)  → extracted exact balances, transaction totals
-Same system. Any document. Zero configuration changes. That is production-grade multimodal AI.
-
-Now push it. Create README.md:
-markdown# Multimodal Document Intelligence Agent
-
-Upload any PDF or image — a multi-agent system reads it visually 
-using GPT-4o vision, extracts structure, reasons about content, 
-and answers any question about it.
-
 ## What Makes This Different
 
 Most document AI systems rely on text extraction (copying text 
